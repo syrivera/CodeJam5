@@ -1,0 +1,6 @@
+@CodeJam5_HostAddress = http://localhost:5036
+
+GET {{CodeJam5_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
